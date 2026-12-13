@@ -58,7 +58,7 @@ For more projects, experiments, and learning work, visit my [portfolio](https://
 ## Education
 
 - **Bachelor of Science in Computer Science** — St. Mary's College, Inc.
-- **Master of Information Technology studies** — University of the Immaculate Conception
+- **Master of Information Technology studies (Incomplete-18 units)** — University of the Immaculate Conception
 
 ## My Approach
 
