@@ -1,4 +1,4 @@
-# Hi, I'm Hny 👋
+# Hi, I'm Honey 👋
 
 I'm an IT professional with more than a decade of experience across database administration, software development, IT operations, and technical education. I enjoy connecting practical IT experience with emerging technologies—and turning what I learn into useful, thoughtful solutions.
 
@@ -43,16 +43,15 @@ A selection of projects and ongoing explorations from my portfolio:
 
 - **[Morse Code Studio](https://github.com/honeylouluzon/morse-code-app)** — A mobile-friendly workspace for encoding, decoding, and practising International Morse code.
 - **[Elista – Record Management Application](https://github.com/honeylouluzon/elista)** — An ongoing application focused on organizing and maintaining records through a practical digital workflow.
+- **[Lean Six Sigma – DMAIC](https://github.com/honeylouluzon/Data-Analysis)** — A Python-based demonstration involving dataset preparation, control charts, and process capability analysis.
 - **[Prompt Tutor](https://github.com/honeylouluzon/Prompt-Tutor)** — A tool for creating, improving, and evaluating prompts across AI models.
 - **[Dot Symphony](https://github.com/honeylouluzon/Dot-Symphony)** — A digital concept combining emotional vocabulary, mind-state tracking, and visual or musical composition.
-- **[Profile Visualizer](https://github.com/honeylouluzon/Profile-Visualizer)** — An LLM-powered personality visualization and social companion concept.
 - **[End-to-End Data, ML, RAG & LLM Platform](https://honeylou.lovable.app)** — A modular learning and portfolio initiative exploring the journey from data foundations and pipelines to machine learning, retrieval, and LLM applications.
 
 ### Data Science & Machine Learning
 
 - **[Heart Failure Prediction](https://github.com/honeylouluzon/Heart-Failure-Prediction-Model)** — A classification project exploring healthcare attributes, feature selection, and prediction.
 - **[AI, ML & Data Science Guided Projects](https://github.com/honeylouluzon/Guided-Project-AI-ML-DataScience)** — Hands-on projects covering banknote data analysis, wine quality, happiness data, IPO listing-gain prediction, and other data science exercises.
-- **[Lean Six Sigma – Measurement Phase](https://github.com/honeylouluzon/Data-Analysis)** — A Python-based demonstration involving dataset preparation, control charts, and process capability analysis.
 
 For more projects, experiments, and learning work, visit my [portfolio](https://honeylou.lovable.app).
 
@@ -69,4 +68,4 @@ I'm especially interested in how dependable data platforms, well-designed system
 
 ---
 
-💬 Feel free to explore my repositories and connect through my [portfolio website](https://honeylou.lovable.app).
+💬 Feel free to connect me through my [portfolio website](https://honeylou.lovable.app/contact).
