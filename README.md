@@ -24,17 +24,6 @@ I'm currently expanding my knowledge and hands-on practice in:
 - **Computer Programmer II** — Local Government Unit
 - **IT Instructor** — ACES Polytechnic College
 
-## Technical Toolkit
-
-| Area | Technologies & Topics |
-|---|---|
-| Databases | Microsoft SQL Server, PostgreSQL, MySQL |
-| Programming & Scripting | Python, SQL, PowerShell |
-| Application Development | Flask, React, TypeScript |
-| Data & Machine Learning | Data analysis, ETL, Spark fundamentals, machine learning, TensorFlow |
-| AI & LLM | Generative AI, prompt engineering, RAG, LLM evaluation, agentic systems |
-| Cloud & Governance | Azure, AWS, security, ISO 27001, responsible AI |
-
 ## Selected Projects
 
 A selection of projects and ongoing explorations from my portfolio:
