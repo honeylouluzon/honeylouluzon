@@ -2,7 +2,7 @@
 
 I'm an IT professional with more than a decade of experience across database administration, software development, IT operations, and technical education. I enjoy connecting practical IT experience with emerging technologies—and turning what I learn into useful, thoughtful solutions.
  
-💼 **GitHub:** [@h](https://github.com/honeylouluzon)
+💼 **GitHub:** [@honey](https://github.com/honeylouluzon)
 
 ## About Me
 
